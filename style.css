@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+header {
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+section {
+    text-align: center;
+    padding: 40px;
+}
+
+footer {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+section {
+    flex: 1;
+}
+nav a:hover {
+    color: lightgray;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+.site-header {
+    /* Ersätt 'din-bild-namn.jpg' med namnet på bilden du laddat upp på din server */
+    background-image: url('din-bild-namn.jpg'); 
+    
+    /* Ser till att bilden täcker hela headern utan att skeva sig */
+    background-size: cover; 
+    
+    /* Centrerar bilden i bakgrunden */
+    background-position: center;
+    
+    /* Ger headern lite utrymme på höjden (justera efter smak) */
+    .site-header {
+        /* 30px i topp/botten, 20px på sidorna */
+        padding: 30px 20px; 
+      }
+    
+    /* Centrerar all text inuti headern */
+    text-align: center; 
+    
+    /* Gör texten vit så den syns tydligt mot den mörka bakgrunden */
+    color: #ffffff; 
+  }
+  
+  /* Stil för själva rubriken */
+  .site-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    font-family: sans-serif; /* Eller det typsnitt du föredrar */
+  }
+  
+  /* Stil för meny-länkarna */
+  .site-header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.1rem;
+  }
+  
+  .site-header nav a:hover {
+    text-decoration: underline; /* Visar ett understreck när man håller musen över */
+  }
+  .site-header {
+    /* Flyttar bilden så att den fokuserar mer på mitten eller toppen */
+    background-position: center center; 
+  }
+  .site-header {
+    background-image: url('header-bg.jpg'); /* Exakt samma namn som du döpte bilden till */
+    background-size: cover;
+    background-position: center;
+    padding: 30px 20px; /* Smalare header */
+  }
